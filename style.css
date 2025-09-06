@@ -1,0 +1,43 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(to right, #4b6cb7, #182848);
+}
+
+.container-card {
+    background-color: #ffffff;
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+                0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    padding: 2.5rem;
+    max-width: 28rem;
+}
+
+.input-field {
+    border: 2px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #4b6cb7;
+    box-shadow: 0 0 0 3px rgba(75, 108, 183, 0.4);
+}
+
+.find-button {
+    background-color: #4b6cb7;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.find-button:hover {
+    background-color: #182848;
+}
+
+.find-button:disabled {
+    background-color: #a0aec0;
+    cursor: not-allowed;
+}

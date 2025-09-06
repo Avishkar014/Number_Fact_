@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Fact Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <div class="container-card w-full text-center">
+        <h1 class="text-3xl font-bold text-gray-800 mb-4">Number Fact Finder</h1>
+        <p class="text-gray-600 mb-8">Enter a number to discover an interesting fact about it.</p>
+
+        <div class="mb-6">
+            <input type="number" id="numberInput" class="input-field w-full text-center text-lg" placeholder="Enter a number">
+        </div>
+
+        <button id="findButton" class="find-button text-white w-full">
+            Find a Fact
+        </button>
+
+        <div id="resultDisplay" class="mt-8 text-lg font-medium text-gray-700 p-4 rounded-xl bg-gray-100 hidden"></div>
+        <div id="errorDisplay" class="mt-8 text-md text-red-600 font-medium hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
